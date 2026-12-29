@@ -1,4 +1,4 @@
-# 🎓 Student Performance System
+# 🎓 Student Management System
 
 ## 📌 Project Overview
 
