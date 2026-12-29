@@ -2,7 +2,7 @@
 
 ## 📌 Project Overview
 
-Student Performance System is a Python-based project designed to manage student academic records and analyze their performance.
+Student Mangement System is a Python-based project designed to manage student academic records and analyze their performance.
 
 The system allows users to enter student details, manage marks, calculate academic results, and view student performance through a simple menu-driven interface.
 
