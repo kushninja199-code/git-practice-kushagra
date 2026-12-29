@@ -36,9 +36,7 @@ This project helped me practise fundamental Python programming concepts:
 ```text
 Student-Performance-System/
 │
-├── main.py
-│
-└── README.md
+└──main.py
 ```
 
 ## 🚀 How to Run
